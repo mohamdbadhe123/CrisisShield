@@ -2,6 +2,19 @@
 
 Beyond Cyber 2026 · Local-government track · Challenge 1 – Smart City Cyber Defense
 
+Author: mohamdbadhe
+
+## What's in this folder
+
+| Path | What it is | How to open |
+|---|---|---|
+| `server.js`, `generator.js`, `public/dashboard.html` | The working prototype: protected municipal site, traffic simulator (residents + botnet + IoT events), live dashboard | `node server.js` → http://localhost:8080/dashboard |
+| `explainer/index.html` | One-minute animated explainer for non-technical audiences (English / Hebrew), for recording a video | Open the file in a browser |
+| `presentation/slides.html` | The 12-slide pitch deck as one page | Open the file in a browser |
+| `presentation/source/` | Deck source: one HTML file per slide; speaker notes are in each slide's `<aside>` | – |
+
+Requires Node.js 18+. No `npm install` needed.
+
 ## The specific problem
 
 During a missile alert, thousands of residents open the municipality website **at the same second** to find the nearest shelter.
